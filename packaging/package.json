@@ -1,41 +1,41 @@
 {
   "schema": 1,
-  "name": "tsudev-luyen-go-phim",
-  "winget": "tsudev.LuyenGoPhim",
-  "homepage": "https://luyen-go-phim.tsudev.com",
+  "name": "tsumind-luyen-go-phim",
+  "winget": "tsumind.LuyenGoPhim",
+  "homepage": "https://game.tsumind.com/luyen-go-phim/",
   "license": "MIT",
   "description": {
     "vi": "Luyện gõ phím ngoại tuyến: đo WPM, độ chính xác, theo dõi tiến bộ ngay trên máy",
     "en": "Offline typing trainer: WPM, accuracy and progress tracking, all on your device"
   },
   "release": {
-    "repo": "TsuGameLabs/tsudev-luyen-go-phim-releases",
+    "repo": "TsuGameLabs/tsumind-luyen-go-phim-releases",
     "tagRegex": "^v(?<version>\\d+\\.\\d+\\.\\d+)(?:-r(?<revision>\\d+))?$",
     "sums": "SHA256SUMS.txt"
   },
   "assets": {
     "windows-x64": {
-      "file": "tsudev-luyen-go-phim-{version}-windows-x86-64.zip",
+      "file": "tsumind-luyen-go-phim-{version}-windows-x86-64.zip",
       "kind": "portable",
-      "bin": "tsudev-luyen-go-phim.exe"
+      "bin": "tsumind-luyen-go-phim.exe"
     },
     "windows-x64-installer": {
-      "file": "tsudev-luyen-go-phim-{version}-windows-x86-64-setup.exe",
+      "file": "tsumind-luyen-go-phim-{version}-windows-x86-64-setup.exe",
       "kind": "installer",
       "installer": "nsis"
     },
     "linux-x64": {
-      "file": "tsudev-luyen-go-phim-{version}-linux-x86-64.tar.gz",
+      "file": "tsumind-luyen-go-phim-{version}-linux-x86-64.tar.gz",
       "kind": "tar",
-      "bin": "tsudev-luyen-go-phim"
+      "bin": "tsumind-luyen-go-phim"
     },
     "linux-x64-appimage": {
-      "file": "tsudev-luyen-go-phim-{version}-linux-x86-64.AppImage",
+      "file": "tsumind-luyen-go-phim-{version}-linux-x86-64.AppImage",
       "kind": "appimage"
     }
   },
   "linux": {
-    "command": "tsudev-luyen-go-phim",
+    "command": "tsumind-luyen-go-phim",
     "icon": "icon.png",
     "desktop": {
       "name": "Luyện Gõ Phím",
@@ -51,9 +51,9 @@
         "typing",
         "WPM",
         "keyboard",
-        "tsudev"
+        "TsuMIND"
       ],
-      "wmClass": "tsudev-luyen-go-phim"
+      "wmClass": "tsumind-luyen-go-phim"
     },
     "deb": {
       "depends": [
